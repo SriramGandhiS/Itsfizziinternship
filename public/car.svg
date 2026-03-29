@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" fill="none">
+  <defs>
+    <linearGradient id="bodyMain" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e85d04"/>
+      <stop offset="30%" stop-color="#ff7b00"/>
+      <stop offset="60%" stop-color="#f77f00"/>
+      <stop offset="100%" stop-color="#e85d04"/>
+    </linearGradient>
+    <linearGradient id="bodyHighlight" x1="0" y1="50" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffa53a"/>
+      <stop offset="50%" stop-color="#ff8c00"/>
+      <stop offset="100%" stop-color="#e67300"/>
+    </linearGradient>
+    <linearGradient id="windshield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6898c8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3a6090" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="rearWindow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5080a8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#304860" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="headlightGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#ffffcc" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffff00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="taillightGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ff3333" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#ff0000" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff0000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="300" cy="175" rx="260" ry="18" fill="rgba(0,0,0,0.3)"/>
+
+  <!-- Main body shell (McLaren shape) -->
+  <path d="M 100 100
+           Q 100 55, 160 40
+           L 240 30
+           Q 300 25, 360 30
+           L 440 40
+           Q 500 55, 500 100
+           Q 500 145, 440 160
+           L 360 170
+           Q 300 175, 240 170
+           L 160 160
+           Q 100 145, 100 100 Z"
+        fill="url(#bodyMain)" filter="url(#shadow)"/>
+
+  <!-- Body panel highlight (top surface) -->
+  <path d="M 120 100
+           Q 120 62, 170 48
+           L 240 38
+           Q 300 33, 360 38
+           L 430 48
+           Q 480 62, 480 100
+           Q 480 138, 430 152
+           L 360 162
+           Q 300 167, 240 162
+           L 170 152
+           Q 120 138, 120 100 Z"
+        fill="url(#bodyHighlight)" opacity="0.7"/>
+
+  <!-- Center ridge line -->
+  <line x1="140" y1="100" x2="460" y2="100" stroke="#c46000" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Air intake scoops (McLaren signature) -->
+  <path d="M 310 48 L 330 48 L 328 62 L 312 62 Z" fill="#1a1a1a" opacity="0.6"/>
+  <path d="M 310 152 L 330 152 L 328 138 L 312 138 Z" fill="#1a1a1a" opacity="0.6"/>
+
+  <!-- Front windshield -->
+  <path d="M 380 55
+           Q 395 50, 420 52
+           L 455 68
+           Q 465 78, 465 100
+           Q 465 122, 455 132
+           L 420 148
+           Q 395 150, 380 145
+           Z"
+        fill="url(#windshield)" stroke="#b35c00" stroke-width="0.5"/>
+
+  <!-- Rear windshield -->
+  <path d="M 220 55
+           Q 205 50, 180 52
+           L 150 68
+           Q 140 78, 140 100
+           Q 140 122, 150 132
+           L 180 148
+           Q 205 150, 220 145
+           Z"
+        fill="url(#rearWindow)" stroke="#b35c00" stroke-width="0.5"/>
+
+  <!-- Cabin/roof panel -->
+  <path d="M 220 58
+           Q 300 50, 380 58
+           L 380 142
+           Q 300 150, 220 142 Z"
+        fill="#111111" stroke="#c46000" stroke-width="0.5"/>
+
+  <!-- Side mirrors (orange body-coloured) -->
+  <ellipse cx="340" cy="38" rx="12" ry="5" fill="#e87800" stroke="#c46000" stroke-width="0.5"/>
+  <ellipse cx="340" cy="162" rx="12" ry="5" fill="#e87800" stroke="#c46000" stroke-width="0.5"/>
+
+  <!-- Front wheel wells -->
+  <ellipse cx="430" cy="55" rx="30" ry="12" fill="#111" stroke="#c46000" stroke-width="0.8"/>
+  <ellipse cx="430" cy="55" rx="18" ry="8" fill="#222"/>
+  <ellipse cx="430" cy="55" rx="6" ry="3" fill="#555"/>
+
+  <ellipse cx="430" cy="145" rx="30" ry="12" fill="#111" stroke="#c46000" stroke-width="0.8"/>
+  <ellipse cx="430" cy="145" rx="18" ry="8" fill="#222"/>
+  <ellipse cx="430" cy="145" rx="6" ry="3" fill="#555"/>
+
+  <!-- Rear wheel wells -->
+  <ellipse cx="170" cy="55" rx="30" ry="12" fill="#111" stroke="#c46000" stroke-width="0.8"/>
+  <ellipse cx="170" cy="55" rx="18" ry="8" fill="#222"/>
+  <ellipse cx="170" cy="55" rx="6" ry="3" fill="#555"/>
+
+  <ellipse cx="170" cy="145" rx="30" ry="12" fill="#111" stroke="#c46000" stroke-width="0.8"/>
+  <ellipse cx="170" cy="145" rx="18" ry="8" fill="#222"/>
+  <ellipse cx="170" cy="145" rx="6" ry="3" fill="#555"/>
+
+  <!-- Headlights -->
+  <ellipse cx="498" cy="80" rx="10" ry="6" fill="url(#headlightGlow)" filter="url(#softGlow)"/>
+  <ellipse cx="498" cy="120" rx="10" ry="6" fill="url(#headlightGlow)" filter="url(#softGlow)"/>
+  <rect x="492" y="77" width="8" height="6" rx="2" fill="#ffffee" opacity="0.9"/>
+  <rect x="492" y="117" width="8" height="6" rx="2" fill="#ffffee" opacity="0.9"/>
+
+  <!-- Taillights -->
+  <ellipse cx="105" cy="78" rx="8" ry="5" fill="url(#taillightGlow)" filter="url(#softGlow)"/>
+  <ellipse cx="105" cy="122" rx="8" ry="5" fill="url(#taillightGlow)" filter="url(#softGlow)"/>
+  <rect x="100" y="75" width="6" height="6" rx="2" fill="#ff2020" opacity="0.9"/>
+  <rect x="100" y="119" width="6" height="6" rx="2" fill="#ff2020" opacity="0.9"/>
+
+  <!-- Front detail lines -->
+  <path d="M 480 70 Q 498 80, 498 100 Q 498 120, 480 130" stroke="#c46000" stroke-width="0.8" fill="none"/>
+
+  <!-- Rear detail lines + diffuser -->
+  <path d="M 120 70 Q 102 80, 102 100 Q 102 120, 120 130" stroke="#c46000" stroke-width="0.8" fill="none"/>
+  <rect x="105" y="95" width="15" height="10" rx="2" fill="#1a1a1a" opacity="0.4"/>
+
+  <!-- McLaren badge area -->
+  <ellipse cx="300" cy="100" rx="10" ry="6" fill="#1a1a1a" opacity="0.3" stroke="#c46000" stroke-width="0.3"/>
+
+  <!-- Speed lines -->
+  <line x1="30" y1="85" x2="85" y2="85" stroke="#ff8c00" stroke-width="1" opacity="0.3" stroke-dasharray="4 6"/>
+  <line x1="15" y1="100" x2="90" y2="100" stroke="#ff8c00" stroke-width="1.2" opacity="0.4" stroke-dasharray="6 4"/>
+  <line x1="30" y1="115" x2="85" y2="115" stroke="#ff8c00" stroke-width="1" opacity="0.3" stroke-dasharray="4 6"/>
+</svg>
