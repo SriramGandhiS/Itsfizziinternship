@@ -1,7 +1,5 @@
 # Itsfizzi Internship Projects
 
-Proprietary Software by Sriram S.
-
 ## Overview
 This repository contains a collection of professional projects developed during my internship at Itsfizzi. These projects showcase high-end UI/UX design, complex animations, and modern web development practices.
 
