@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Itsfizzi Internship Projects
 
-## Getting Started
+Proprietary Software by Sriram S.
 
-First, run the development server:
+## Overview
+This repository contains a collection of professional projects developed during my internship at Itsfizzi. These projects showcase high-end UI/UX design, complex animations, and modern web development practices.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The primary focus of this repository is the **ITZFIZZ Premium Hero Project**, a high-performance landing page featuring advanced interaction design and smooth motion graphics.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deliverables
+- **Premium Hero Section**: A high-impact landing page experience with seamless animations.
+- **Interactive UI Components**: Custom-built React components designed for performance and aesthetics.
+- **Motion Design Integration**: Implementation of complex animation sequences using GSAP.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Technical Stack
+- **Framework**: Next.js 16.2.1 (App Router)
+- **Library**: React 19.2.4
+- **Language**: TypeScript
+- **Animations**: GSAP (GreenSock Animation Platform) with @gsap/react
+- **Smooth Scrolling**: Lenis
+- **Styling**: Tailwind CSS 4.0
+- **Development**: ESLint, PostCSS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Proprietary Notice
+This project is the private intellectual property of Sriram S and is not open-sourced for public use or distribution. 
 
-## Learn More
+For inquiries or professional collaboration, please contact Sriram S via the official website: [sriram.website](https://sriram.website/)
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Made by Sriram S - Proprietary Web Application
